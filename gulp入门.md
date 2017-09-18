@@ -13,7 +13,10 @@
     2. 进入到项目文件下，安装npm install gulp-less --save-dev
     (全局安装gulp是为了执行gulp任务，本地安装gulp是为了调用gulp插件的功能)
     3. 新建gulpfile.js(放置于js文件中即可)
-> 内容如下：
+    4. 说明：gulp 任务名称; 
+       编译less：gulp testLess;
+       当执行gulp default 或 gulp 将会调用default任务里的所有任务['testLess']
+> 3的内容如下：
 > //导入工具包 require('node_modules里对应模块')
 > var gulp = require('gulp'), //本地安装gulp所用到的地方
 >     less = require('gulp-less');
@@ -26,6 +29,4 @@
 > });
 >  
 > gulp.task('default',['testLess']); //定义默认任务
-    4. 说明：gulp 任务名称; 
-       编译less：gulp testLess;
-       当执行gulp default 或 gulp 将会调用default任务里的所有任务['testLess']
+    
