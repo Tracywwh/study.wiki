@@ -9,4 +9,7 @@
     2.npm init 新建配置文件，对应输入相应内容(可留白)
 
 ### 安装gulp插件(gulp-less为例)
-    1. npm install gulp-less --save-dev
+    1. 本地安装gulp：npm install gulp --save-dev
+    2. 进入到项目文件下，安装npm install gulp-less --save-dev
+    (全局安装gulp是为了执行gulp任务，本地安装gulp是为了调用gulp插件的功能)
+    3. 新建gulpfile.js(放置于js文件中即可)
