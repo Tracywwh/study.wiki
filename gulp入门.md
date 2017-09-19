@@ -13,7 +13,7 @@
     1. 本地安装gulp：npm install gulp --save-dev(使用gulp -v 查看版本号)
     2. 进入到项目文件下，安装npm install gulp-less --save-dev
     (全局安装gulp是为了执行gulp任务，本地安装gulp是为了调用gulp插件的功能)
-    3. 新建gulpfile.js(放置于js文件中即可)
+    3. 新建gulpfile.js(放置于nodel_module同级)
     4. 执行
        说明：gulp 任务名称; 
        编译less：gulp testLess;
@@ -28,7 +28,7 @@
 > gulp.task('testLess', function () {<br>
 >  &nbsp; &nbsp; &nbsp; &nbsp;gulp.src('src/less/index.less') //该任务针对的文件<br>
 >  &nbsp; &nbsp; &nbsp; &nbsp;.pipe(less()) //该任务调用的模块<br>
->   &nbsp; &nbsp; &nbsp; &nbsp;.pipe(gulp.dest('src/css')); //将会在src/css下生成index.css<br>
+>   &nbsp; &nbsp; &nbsp; &nbsp;.pipe(gulp.dest('src/css')); //将会在src/css下生成index.css，路径需谨慎<br>
 > });<br>
 >  
 > gulp.task('default',['testLess']); //定义默认任
